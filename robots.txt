@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://louispatrix001-svg.github.io/sitemap.xml
